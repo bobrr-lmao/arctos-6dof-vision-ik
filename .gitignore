@@ -1,0 +1,28 @@
+# Python caches and packaging
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local camera calibration and runtime outputs
+camera_calib.json
+captura_*.png
+*.mp4
+*.csv
+*.pt
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

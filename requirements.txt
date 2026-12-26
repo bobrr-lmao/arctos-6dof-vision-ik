@@ -1,0 +1,7 @@
+numpy>=1.21
+opencv-python>=4.7
+
+# Optional:
+# pyserial>=3.5        # for --grbl and --serial (real hardware)
+# ultralytics>=8.0     # for --detector yolo
+# pytest               # for python -m pytest tests
